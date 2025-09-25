@@ -13,10 +13,10 @@ for (let select of dropdowns) {
     // Loop through the currencies in the countryList
     for (let currCode in countryList) {
         let newOption = document.createElement("option");
-        newOption.innerText = `${currCode}`; // Option text is the currency code + name
+        newOption.innerText = `${currCode}`; // Option text is the currency code
         newOption.value = currCode; // Option value is the currency code
 
-        // Check if the select is for "From" and the currency code is USD, if so, set the selected option
+        // Check if the select is for "From" and the currency code is NPR, if so, set the selected option
         if (select.name === "from" && currCode === "NPR") {
             newOption.selected = true; // Set the option to be selected
         }
